@@ -1,0 +1,23 @@
+model:
+  base_name: "Qwen/Qwen2.5-7B-Instruct" # Замените на доступную версию Qwen
+  use_lora: true
+  lora_r: 16
+  lora_alpha: 32
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+  lora_dropout: 0.05
+
+train:
+  output_dir: "./output/component_parser_v1"
+  num_epochs: 3
+  batch_size: 4
+  gradient_accumulation: 4
+  learning_rate: 2.0e-4
+  max_length: 512
+  early_stopping_patience: 2
+  mixed_precision: "fp16" # "fp16" | "bf16" | null
+  seed: 42
+
+paths:
+  raw_ "./data/raw_components.txt"
+  processed_ "./data/processed_dataset.jsonl"
+  logs: "./logs"
