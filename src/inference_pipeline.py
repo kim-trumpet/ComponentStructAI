@@ -18,17 +18,34 @@ class ComponentSchema(BaseModel):
 
 class InferenceEngine:
     def __init__(self, adapter_path: str, base_model: str = "Qwen/Qwen2.5-7B-Instruct") -> None:
-        self.tokenizer = AutoTokenizer.from_pretrained(adapter_path, trust_remote_code=True)
+        # 1. Токенизатор загружаем из БАЗОВОЙ модели (она скачивается из интернета)
+        logger.info(f"Загрузка токенизатора из {base_model}...")
+        self.tokenizer = AutoTokenizer.from_pretrained(base_model, trust_remote_code=True)
+        
+        # 2. Загружаем базовую модель (веса Qwen)
+        logger.info(f"Загрузка модели {base_model}...")
         self.model = AutoModelForCausalLM.from_pretrained(
-            base_model, torch_dtype=torch.float16, device_map="auto", trust_remote_code=True
+            base_model, 
+            torch_dtype=torch.float16, 
+            device_map="auto", 
+            trust_remote_code=True
         )
-        # Загрузка LoRA весов поверх базы
+        
+        # 3. Загружаем ТОЛЬКО обученные веса (LoRA адаптеры) поверх модели
+        logger.info(f"Подгрузка адаптеров из {adapter_path}...")
         self.model.load_adapter(adapter_path)
+        
+        # 4. Создаем пайплайн
         self.pipe = pipeline(
-            "text-generation", model=self.model, tokenizer=self.tokenizer,
-            device_map="auto", max_new_tokens=256, temperature=0.1, do_sample=False
+            "text-generation", 
+            model=self.model, 
+            tokenizer=self.tokenizer,
+            device_map="auto", 
+            max_new_tokens=256, 
+            temperature=0.1, 
+            do_sample=False
         )
-
+        
     def parse_line(self, text: str) -> Optional[Dict]:
         prompt = f"### Instruction:\nИзвлеки структуру компонента из текста. Верни только JSON.\n### Input:\n{text}\n### Response:\n"
         try:
