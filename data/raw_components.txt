@@ -1,0 +1,5 @@
+Резистор R1 10кОм ±5% 0805 SMD / 1234-5678-AB / Vishay / 100 шт.
+Конденсатор C1 100нФ 16V X7R 0603 / CAP-100NF-0603 / Murata / 500 шт.
+Транзистор Q1 BC547 NPN TO-92 / BC547-T92 / Infineon / 200 шт.
+Микросхема U1 ATmega328P-PU DIP-28 / ATMEGA328P-DIP / Microchip / 50 шт.
+Диод D1 1N4148 DO-35 / 1N4148-DO35 / Nexperia / 1000 шт.

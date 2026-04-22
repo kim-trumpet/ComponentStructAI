@@ -1,28 +1,4 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-
-# Virtualenv & deps
-.venv/
-env/
-venv/
-*.egg-info/
-dist/
-
-# ML/Transformers
-*.pt
-*.bin
-*.safetensors
-output/
-logs/
-runs/
-
-# Data & IDE
-data/
-.vscode/
-.idea/
-*.csv
-*.jsonl
-.DS_Store
+```gitignore
+# Configuration and markdown files don't need special ignores
+# No build artifacts, dependencies, or temporary files detected in changes
+```

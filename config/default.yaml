@@ -18,6 +18,6 @@ train:
   seed: 42
 
 paths:
-  raw_ "./data/raw_components.txt"
-  processed_ "./data/processed_dataset.jsonl"
+  raw_data: "./data/raw_components.txt"
+  processed_data: "./data/processed_dataset.jsonl"
   logs: "./logs"
