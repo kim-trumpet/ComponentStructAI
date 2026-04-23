@@ -1,4 +1,10 @@
-```gitignore
-# Configuration and markdown files don't need special ignores
-# No build artifacts, dependencies, or temporary files detected in changes
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Output files
+output/
+outlook_processor.log
 ```

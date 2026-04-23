@@ -1,0 +1,22 @@
+{
+  "1234-5678-ab": {
+    "source": "DigiKey (demo)",
+    "part_number": "1234-5678-AB",
+    "description": "Компонент 1234-5678-AB - информация из демо-базы DigiKey"
+  },
+  "cap-100nf": {
+    "source": "DigiKey (demo)",
+    "part_number": "CAP-100NF",
+    "description": "Компонент CAP-100NF - информация из демо-базы DigiKey"
+  },
+  "bc547": {
+    "source": "DigiKey (demo)",
+    "part_number": "BC547",
+    "description": "Компонент BC547 - информация из демо-базы DigiKey"
+  },
+  "1n4148-do35": {
+    "source": "DigiKey (demo)",
+    "part_number": "1N4148-DO35",
+    "description": "Компонент 1N4148-DO35 - информация из демо-базы DigiKey"
+  }
+}
