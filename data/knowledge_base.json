@@ -1,0 +1,96 @@
+{
+  "entries": [
+    {
+      "question": "привет",
+      "answer": "Привет! 👋 Рад вас видеть! Чем могу помочь?",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749209",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "здравствуй",
+      "answer": "Здравствуйте! 😊 Как ваши дела?",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749292",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "как дела",
+      "answer": "У меня всё отлично! Готов помогать вам работать эффективнее.",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749432",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "что делаешь",
+      "answer": "Анализирую контекст и учусь помогать вам лучше.",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749483",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "расскажи о себе",
+      "answer": "Я AI-помощник для повышения продуктивности. Учусь на ваших действиях и запоминаю предпочтения.",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749525",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "что умеешь",
+      "answer": "Я умею:\n• Отвечать на вопросы с учётом контекста\n• Читать текст с экрана и сайтов\n• Анализировать продуктивность\n• Запоминать ваши предпочтения\n• Вести естественный диалог\n• Искать информацию в интернете",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749584",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "покажи окна",
+      "answer": "Сейчас покажу открытые окна...",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749671",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "продуктивность",
+      "answer": "Анализирую вашу активность...",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749736",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "помощь",
+      "answer": "Просто пишите вопросы или используйте кнопки внизу. Я запомню наш разговор!",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749801",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    },
+    {
+      "question": "спасибо",
+      "answer": "Всегда пожалуйста! 😊 Обращайтесь в любое время.",
+      "source": "manual",
+      "timestamp": "2026-04-17T21:55:16.749901",
+      "use_count": 0,
+      "last_used": null,
+      "priority": 1.0
+    }
+  ],
+  "last_cleanup": null,
+  "saved_at": "2026-04-17T21:56:03.729263"
+}

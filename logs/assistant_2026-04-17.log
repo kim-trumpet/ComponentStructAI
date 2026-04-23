@@ -1,0 +1,510 @@
+2026-04-17 18:29:52.366 | INFO     | __main__:main:442 - ==================================================
+2026-04-17 18:29:52.370 | INFO     | __main__:main:443 - AI Assistant для повышения продуктивности
+2026-04-17 18:29:52.373 | INFO     | __main__:main:444 - Система: cpu
+2026-04-17 18:29:52.375 | INFO     | __main__:main:445 - Память: 6000MB
+2026-04-17 18:29:52.375 | INFO     | __main__:main:446 - ==================================================
+2026-04-17 18:29:52.375 | INFO     | __main__:__init__:34 - Инициализация AI Assistant...
+2026-04-17 18:29:55.702 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 55 записей
+2026-04-17 18:29:55.718 | INFO     | models.dialog_model:load:441 - Диалоговая система загружена
+2026-04-17 18:29:55.719 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 18:29:55.722 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 55 записей
+2026-04-17 18:29:55.722 | INFO     | __main__:_load_data:78 - Данные успешно загружены
+2026-04-17 18:29:55.725 | INFO     | __main__:_init_base_knowledge:122 - Начинаю начальное обучение...
+2026-04-17 18:29:55.725 | INFO     | models.dialog_model:train_initial:272 - Обучение на 191 примерах...
+2026-04-17 18:29:59.119 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/20 - Train Loss: 7.3706, Val Loss: 7.3592
+2026-04-17 18:30:02.332 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/20 - Train Loss: 7.3571, Val Loss: 7.3480
+2026-04-17 18:30:06.709 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/20 - Train Loss: 7.3368, Val Loss: 7.3372
+2026-04-17 18:30:10.911 | INFO     | models.dialog_model:train_initial:302 - Epoch 4/20 - Train Loss: 7.3210, Val Loss: 7.3259
+2026-04-17 18:30:14.102 | INFO     | models.dialog_model:train_initial:302 - Epoch 5/20 - Train Loss: 7.3051, Val Loss: 7.3136
+2026-04-17 18:30:17.510 | INFO     | models.dialog_model:train_initial:302 - Epoch 6/20 - Train Loss: 7.2886, Val Loss: 7.3001
+2026-04-17 18:30:21.406 | INFO     | models.dialog_model:train_initial:302 - Epoch 7/20 - Train Loss: 7.2651, Val Loss: 7.2859
+2026-04-17 18:30:25.174 | INFO     | models.dialog_model:train_initial:302 - Epoch 8/20 - Train Loss: 7.2402, Val Loss: 7.2682
+2026-04-17 18:30:28.354 | INFO     | models.dialog_model:train_initial:302 - Epoch 9/20 - Train Loss: 7.2132, Val Loss: 7.2237
+2026-04-17 18:30:31.389 | INFO     | models.dialog_model:train_initial:302 - Epoch 10/20 - Train Loss: 7.1091, Val Loss: 7.1260
+2026-04-17 18:30:34.339 | INFO     | models.dialog_model:train_initial:302 - Epoch 11/20 - Train Loss: 6.9285, Val Loss: 6.9752
+2026-04-17 18:30:37.384 | INFO     | models.dialog_model:train_initial:302 - Epoch 12/20 - Train Loss: 6.6640, Val Loss: 6.8318
+2026-04-17 18:30:40.360 | INFO     | models.dialog_model:train_initial:302 - Epoch 13/20 - Train Loss: 6.3480, Val Loss: 6.8412
+2026-04-17 18:30:43.371 | INFO     | models.dialog_model:train_initial:302 - Epoch 14/20 - Train Loss: 6.1529, Val Loss: 6.8402
+2026-04-17 18:30:46.144 | INFO     | models.dialog_model:train_initial:302 - Epoch 15/20 - Train Loss: 6.0247, Val Loss: 6.8125
+2026-04-17 18:30:48.981 | INFO     | models.dialog_model:train_initial:302 - Epoch 16/20 - Train Loss: 6.0393, Val Loss: 6.7803
+2026-04-17 18:30:52.039 | INFO     | models.dialog_model:train_initial:302 - Epoch 17/20 - Train Loss: 5.8306, Val Loss: 6.7597
+2026-04-17 18:30:55.044 | INFO     | models.dialog_model:train_initial:302 - Epoch 18/20 - Train Loss: 5.7818, Val Loss: 6.7409
+2026-04-17 18:30:58.021 | INFO     | models.dialog_model:train_initial:302 - Epoch 19/20 - Train Loss: 5.8468, Val Loss: 6.7186
+2026-04-17 18:31:01.032 | INFO     | models.dialog_model:train_initial:302 - Epoch 20/20 - Train Loss: 5.7234, Val Loss: 6.7037
+2026-04-17 18:31:01.084 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-17 18:31:01.085 | INFO     | __main__:__init__:67 - AI Assistant готов к работе
+2026-04-17 18:31:01.085 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 18:31:01.085571
+2026-04-17 18:31:01.088 | INFO     | __main__:start_monitoring:394 - Мониторинг и автообучение запущены
+2026-04-17 18:31:02.175 | INFO     | __main__:run:421 - Запуск AI Assistant...
+2026-04-17 18:37:37.347 | INFO     | __main__:signal_handler:451 - Получен сигнал завершения
+2026-04-17 18:37:37.347 | INFO     | __main__:stop:398 - Остановка AI Assistant...
+2026-04-17 18:37:37.371 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 18:37:37.404 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_183737.pkl
+2026-04-17 18:37:37.408 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 55 записей, 0.02 MB
+2026-04-17 18:37:37.409 | INFO     | __main__:stop:411 - AI Assistant остановлен
+2026-04-17 18:51:16.514 | INFO     | __main__:main:307 - ==================================================
+2026-04-17 18:51:16.514 | INFO     | __main__:main:308 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 18:51:16.514 | INFO     | __main__:main:309 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 18:51:16.515 | INFO     | __main__:main:310 - ==================================================
+2026-04-17 18:51:16.515 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 18:51:19.017 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 55 записей
+2026-04-17 18:51:19.046 | INFO     | models.dialog_model:load:161 - Загружено 191 знаний
+2026-04-17 18:51:19.065 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 18:51:19.069 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 55 записей
+2026-04-17 18:51:19.070 | INFO     | __main__:_load_data:76 - Данные успешно загружены
+2026-04-17 18:51:19.074 | INFO     | __main__:_init_base_knowledge:103 - Начинаю начальное обучение...
+2026-04-17 18:51:19.074 | INFO     | models.dialog_model:train_initial:81 - Обучение на 191 примерах...
+2026-04-17 18:51:19.074 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 18:51:19.074 | INFO     | __main__:__init__:68 - AI Assistant готов к работе
+2026-04-17 18:51:19.075 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 18:51:19.075023
+2026-04-17 18:51:19.076 | INFO     | __main__:start_monitoring:278 - Мониторинг и автообучение запущены
+2026-04-17 18:51:20.442 | INFO     | __main__:run:297 - Запуск...
+2026-04-17 18:52:50.146 | INFO     | __main__:_safe_add_knowledge:117 - Авто-переобучение...
+2026-04-17 18:52:50.146 | INFO     | models.dialog_model:train_initial:81 - Обучение на 195 примерах...
+2026-04-17 18:52:50.146 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 18:54:24.384 | INFO     | __main__:_safe_add_knowledge:117 - Авто-переобучение...
+2026-04-17 18:54:24.385 | INFO     | models.dialog_model:train_initial:81 - Обучение на 210 примерах...
+2026-04-17 18:54:24.385 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:03:40.158 | INFO     | __main__:stop:281 - Остановка...
+2026-04-17 19:03:40.198 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:03:40.232 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_190340.pkl
+2026-04-17 19:03:40.236 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 75 записей, 0.03 MB
+2026-04-17 19:03:40.238 | INFO     | __main__:stop:291 - Готово.
+2026-04-17 19:03:52.314 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:03:52.314 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:03:52.315 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:03:52.315 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:03:52.315 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:06:37.440 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:06:37.440 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:06:37.441 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:06:37.441 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:06:37.441 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:08:26.004 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:08:26.004 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:08:26.005 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:08:26.005 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:08:26.005 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:08:28.475 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 75 записей
+2026-04-17 19:08:28.508 | INFO     | models.dialog_model:load:161 - Загружено 211 знаний
+2026-04-17 19:08:28.532 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:08:28.533 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 75 записей
+2026-04-17 19:08:28.576 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:08:28.576 | INFO     | __main__:_load_data:76 - Данные успешно загружены
+2026-04-17 19:08:28.581 | INFO     | __main__:_init_base_knowledge:103 - Начинаю начальное обучение...
+2026-04-17 19:08:28.581 | INFO     | models.dialog_model:train_initial:81 - Обучение на 211 примерах...
+2026-04-17 19:08:28.582 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:08:28.582 | INFO     | __main__:__init__:68 - AI Assistant готов к работе
+2026-04-17 19:08:28.582 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:08:28.582801
+2026-04-17 19:08:28.584 | INFO     | __main__:start_monitoring:310 - Мониторинг и автообучение запущены
+2026-04-17 19:08:29.343 | INFO     | __main__:run:329 - Запуск...
+2026-04-17 19:15:28.895 | ERROR    | gui.dialog_window:process_message:145 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:15:35.496 | ERROR    | gui.dialog_window:process_message:145 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:15:42.291 | INFO     | __main__:stop:313 - Остановка...
+2026-04-17 19:15:42.314 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:15:42.338 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_191542.pkl
+2026-04-17 19:15:42.345 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 75 записей, 0.03 MB
+2026-04-17 19:15:42.347 | INFO     | __main__:stop:323 - Готово.
+2026-04-17 19:15:52.230 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:15:52.230 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:15:52.231 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:15:52.231 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:15:52.231 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:15:54.704 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 75 записей
+2026-04-17 19:15:54.734 | INFO     | models.dialog_model:load:161 - Загружено 211 знаний
+2026-04-17 19:15:54.736 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:15:54.737 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 75 записей
+2026-04-17 19:15:54.749 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:15:54.749 | INFO     | __main__:_load_data:76 - Данные успешно загружены
+2026-04-17 19:15:54.752 | INFO     | __main__:_init_base_knowledge:103 - Начинаю начальное обучение...
+2026-04-17 19:15:54.752 | INFO     | models.dialog_model:train_initial:81 - Обучение на 211 примерах...
+2026-04-17 19:15:54.752 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:15:54.753 | INFO     | __main__:__init__:68 - AI Assistant готов к работе
+2026-04-17 19:15:54.753 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:15:54.753316
+2026-04-17 19:15:54.758 | INFO     | __main__:start_monitoring:310 - Мониторинг и автообучение запущены
+2026-04-17 19:15:55.628 | INFO     | __main__:run:329 - Запуск...
+2026-04-17 19:17:33.255 | ERROR    | gui.dialog_window:process_message:167 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:17:57.886 | ERROR    | gui.dialog_window:process_message:167 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:18:03.254 | ERROR    | gui.dialog_window:process_message:167 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:19:05.746 | INFO     | __main__:stop:313 - Остановка...
+2026-04-17 19:19:05.769 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:19:05.780 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_191905.pkl
+2026-04-17 19:19:05.785 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 76 записей, 0.03 MB
+2026-04-17 19:19:05.787 | INFO     | __main__:stop:323 - Готово.
+2026-04-17 19:23:10.693 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:23:10.694 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:23:10.694 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:23:10.694 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:23:10.694 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:23:13.171 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:23:13.202 | INFO     | models.dialog_model:load:161 - Загружено 212 знаний
+2026-04-17 19:23:13.204 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:23:13.205 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:23:13.217 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:23:13.217 | INFO     | __main__:_load_data:76 - Данные успешно загружены
+2026-04-17 19:23:13.220 | INFO     | __main__:_init_base_knowledge:103 - Начинаю начальное обучение...
+2026-04-17 19:23:13.221 | INFO     | models.dialog_model:train_initial:81 - Обучение на 212 примерах...
+2026-04-17 19:23:13.221 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:23:13.221 | INFO     | __main__:__init__:68 - AI Assistant готов к работе
+2026-04-17 19:23:13.221 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:23:13.221800
+2026-04-17 19:23:13.223 | INFO     | __main__:start_monitoring:310 - Мониторинг и автообучение запущены
+2026-04-17 19:23:14.019 | INFO     | __main__:run:329 - Запуск...
+2026-04-17 19:23:44.914 | ERROR    | gui.dialog_window:process_message:167 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:25:45.094 | INFO     | __main__:stop:313 - Остановка...
+2026-04-17 19:25:45.130 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:25:45.142 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_192545.pkl
+2026-04-17 19:25:45.148 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 76 записей, 0.03 MB
+2026-04-17 19:25:45.150 | INFO     | __main__:stop:323 - Готово.
+2026-04-17 19:26:04.917 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:26:04.917 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:26:04.917 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:26:04.918 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:26:04.918 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:26:07.337 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:26:07.368 | INFO     | models.dialog_model:load:161 - Загружено 212 знаний
+2026-04-17 19:26:07.370 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:26:07.373 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:26:07.383 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:26:07.384 | INFO     | __main__:_load_data:76 - Данные успешно загружены
+2026-04-17 19:26:07.388 | INFO     | __main__:_init_base_knowledge:103 - Начинаю начальное обучение...
+2026-04-17 19:26:07.388 | INFO     | models.dialog_model:train_initial:81 - Обучение на 212 примерах...
+2026-04-17 19:26:07.390 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:26:07.391 | INFO     | __main__:__init__:68 - AI Assistant готов к работе
+2026-04-17 19:26:07.391 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:26:07.391874
+2026-04-17 19:26:07.395 | INFO     | __main__:start_monitoring:310 - Мониторинг и автообучение запущены
+2026-04-17 19:26:08.236 | INFO     | __main__:run:329 - Запуск...
+2026-04-17 19:26:41.891 | ERROR    | gui.dialog_window:process_message:167 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:28:21.572 | INFO     | __main__:stop:313 - Остановка...
+2026-04-17 19:28:21.596 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:28:21.611 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_192821.pkl
+2026-04-17 19:28:21.618 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 76 записей, 0.03 MB
+2026-04-17 19:28:21.620 | INFO     | __main__:stop:323 - Готово.
+2026-04-17 19:32:31.874 | INFO     | __main__:main:339 - ==================================================
+2026-04-17 19:32:31.875 | INFO     | __main__:main:340 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:32:31.875 | INFO     | __main__:main:341 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:32:31.875 | INFO     | __main__:main:342 - ==================================================
+2026-04-17 19:32:31.875 | INFO     | __main__:__init__:35 - Инициализация AI Assistant...
+2026-04-17 19:32:34.316 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:32:34.348 | INFO     | models.dialog_model:load:161 - Загружено 212 знаний
+2026-04-17 19:32:34.352 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:32:34.354 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:32:34.365 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:32:34.365 | INFO     | __main__:_load_data:76 - Данные успешно загружены
+2026-04-17 19:32:34.372 | INFO     | __main__:_init_base_knowledge:103 - Начинаю начальное обучение...
+2026-04-17 19:32:34.373 | INFO     | models.dialog_model:train_initial:81 - Обучение на 212 примерах...
+2026-04-17 19:32:34.374 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:32:34.374 | INFO     | __main__:__init__:68 - AI Assistant готов к работе
+2026-04-17 19:32:34.375 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:32:34.375102
+2026-04-17 19:32:34.376 | INFO     | __main__:start_monitoring:310 - Мониторинг и автообучение запущены
+2026-04-17 19:32:35.215 | INFO     | __main__:run:329 - Запуск...
+2026-04-17 19:33:23.767 | ERROR    | gui.dialog_window:process_message:167 - Error processing message: name 'Calculator' is not defined
+2026-04-17 19:43:14.109 | INFO     | __main__:stop:313 - Остановка...
+2026-04-17 19:43:14.140 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:43:14.179 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_194314.pkl
+2026-04-17 19:43:14.184 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 76 записей, 0.03 MB
+2026-04-17 19:43:14.187 | INFO     | __main__:stop:323 - Готово.
+2026-04-17 19:43:43.056 | INFO     | __main__:main:359 - ==================================================
+2026-04-17 19:43:43.056 | INFO     | __main__:main:360 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:43:43.057 | INFO     | __main__:main:361 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:43:43.057 | INFO     | __main__:main:362 - ==================================================
+2026-04-17 19:43:43.057 | INFO     | __main__:__init__:36 - Инициализация AI Assistant...
+2026-04-17 19:43:45.580 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:43:45.607 | INFO     | models.dialog_model:load:161 - Загружено 212 знаний
+2026-04-17 19:43:45.609 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:43:45.611 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:43:45.622 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:43:45.622 | INFO     | __main__:_load_data:77 - Данные успешно загружены
+2026-04-17 19:43:45.625 | INFO     | __main__:_init_base_knowledge:104 - Начинаю начальное обучение...
+2026-04-17 19:43:45.626 | INFO     | models.dialog_model:train_initial:81 - Обучение на 212 примерах...
+2026-04-17 19:43:45.626 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:43:45.626 | INFO     | __main__:__init__:69 - AI Assistant готов к работе
+2026-04-17 19:43:45.626 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:43:45.626750
+2026-04-17 19:43:45.629 | INFO     | __main__:start_monitoring:330 - Мониторинг и автообучение запущены
+2026-04-17 19:43:46.455 | INFO     | __main__:run:349 - Запуск...
+2026-04-17 19:43:48.041 | INFO     | __main__:stop:333 - Остановка...
+2026-04-17 19:43:48.068 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:43:48.072 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_194348.pkl
+2026-04-17 19:43:48.076 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 76 записей, 0.03 MB
+2026-04-17 19:43:48.079 | INFO     | __main__:stop:343 - Готово.
+2026-04-17 19:43:59.492 | INFO     | __main__:main:359 - ==================================================
+2026-04-17 19:43:59.493 | INFO     | __main__:main:360 - AI Assistant v2.0 (Human-like Dialog)
+2026-04-17 19:43:59.493 | INFO     | __main__:main:361 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 19:43:59.493 | INFO     | __main__:main:362 - ==================================================
+2026-04-17 19:43:59.494 | INFO     | __main__:__init__:36 - Инициализация AI Assistant...
+2026-04-17 19:44:01.976 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:44:02.007 | INFO     | models.dialog_model:load:161 - Загружено 212 знаний
+2026-04-17 19:44:02.009 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:44:02.010 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 76 записей
+2026-04-17 19:44:02.025 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 19:44:02.025 | INFO     | __main__:_load_data:77 - Данные успешно загружены
+2026-04-17 19:44:02.029 | INFO     | __main__:_init_base_knowledge:104 - Начинаю начальное обучение...
+2026-04-17 19:44:02.030 | INFO     | models.dialog_model:train_initial:81 - Обучение на 212 примерах...
+2026-04-17 19:44:02.031 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 19:44:02.033 | INFO     | __main__:__init__:69 - AI Assistant готов к работе
+2026-04-17 19:44:02.034 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 19:44:02.034425
+2026-04-17 19:44:02.037 | INFO     | __main__:start_monitoring:330 - Мониторинг и автообучение запущены
+2026-04-17 19:44:02.981 | INFO     | __main__:run:349 - Запуск...
+2026-04-17 19:44:07.546 | INFO     | __main__:process_user_input:221 - 📩 Вопрос: 'приет'
+2026-04-17 19:44:18.703 | INFO     | __main__:process_user_input:221 - 📩 Вопрос: 'который час?'
+2026-04-17 19:44:34.520 | INFO     | __main__:process_user_input:221 - 📩 Вопрос: 'как твои дела?'
+2026-04-17 19:45:13.664 | INFO     | __main__:stop:333 - Остановка...
+2026-04-17 19:45:13.690 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 19:45:13.696 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_194513.pkl
+2026-04-17 19:45:13.700 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 78 записей, 0.03 MB
+2026-04-17 19:45:13.703 | INFO     | __main__:stop:343 - Готово.
+2026-04-17 20:37:28.075 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 20:37:28.076 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 20:37:28.077 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 20:37:28.077 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 20:37:28.077 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 20:37:30.735 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 78 записей
+2026-04-17 20:37:30.773 | INFO     | models.dialog_model:load:161 - Загружено 214 знаний
+2026-04-17 20:37:30.776 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 20:37:30.778 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 78 записей
+2026-04-17 20:37:30.800 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 20:37:30.811 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 20:37:30.815 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 20:37:30.815 | INFO     | models.dialog_model:train_initial:81 - Обучение на 214 примерах...
+2026-04-17 20:37:30.815 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 20:37:30.816 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 20:37:30.816 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 20:37:30.816719
+2026-04-17 20:37:30.822 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 20:37:31.998 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 20:38:08.946 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'скачать книгу: 2600'
+2026-04-17 20:38:08.947 | INFO     | core.book_downloader:download_gutenberg:67 - ⬇️ Скачиваю #2600...
+2026-04-17 20:39:22.026 | WARNING  | core.book_downloader:download_gutenberg:87 - ❌ Ошибка #2600: ('Connection broken: IncompleteRead(1164805 bytes read, 2194600 more expected)', IncompleteRead(1164805 bytes read, 2194600 more expected))
+2026-04-17 20:39:29.222 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 20:39:29.243 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 20:39:29.248 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_203929.pkl
+2026-04-17 20:39:29.254 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 84 записей, 0.04 MB
+2026-04-17 20:39:29.256 | ERROR    | __main__:stop:373 - Ошибка сохранения: name 'time' is not defined
+2026-04-17 20:39:29.256 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 20:51:48.952 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 20:51:48.953 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 20:51:48.953 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 20:51:48.954 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 20:51:48.954 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 20:51:51.707 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 84 записей
+2026-04-17 20:51:51.729 | INFO     | core.course_indexer:_load:133 - 📦 Индекс загружен: 1 чанков
+2026-04-17 20:51:51.765 | INFO     | models.dialog_model:load:161 - Загружено 220 знаний
+2026-04-17 20:51:51.767 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 20:51:51.768 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 84 записей
+2026-04-17 20:51:51.782 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 20:51:51.784 | INFO     | core.course_indexer:_load:133 - 📦 Индекс загружен: 1 чанков
+2026-04-17 20:51:51.784 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 20:51:51.788 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 20:51:51.788 | INFO     | models.dialog_model:train_initial:81 - Обучение на 220 примерах...
+2026-04-17 20:51:51.789 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 20:51:51.789 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 20:51:51.789 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 20:51:51.789726
+2026-04-17 20:51:51.791 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 20:51:52.766 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 20:51:59.497 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'библиотека'
+2026-04-17 20:52:24.365 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'найти в книгах: Раскольников'
+2026-04-17 20:52:31.510 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'найти в книгах: что такое дебет'
+2026-04-17 20:52:38.366 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'поиск: как работает функция в Python'
+2026-04-17 20:52:56.198 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 20:52:56.222 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 20:52:56.232 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_205256.pkl
+2026-04-17 20:52:56.236 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 84 записей, 0.04 MB
+2026-04-17 20:52:56.238 | INFO     | core.course_indexer:save:145 - 💾 Индекс сохранён: 1 чанков
+2026-04-17 20:52:56.238 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 21:10:23.263 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 21:10:23.264 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 21:10:23.264 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:10:23.264 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 21:10:23.264 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 21:10:25.924 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 84 записей
+2026-04-17 21:10:26.161 | INFO     | core.course_indexer:_load:183 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:10:26.193 | INFO     | models.dialog_model:load:161 - Загружено 220 знаний
+2026-04-17 21:10:26.196 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:10:26.198 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 84 записей
+2026-04-17 21:10:26.215 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:10:26.460 | INFO     | core.course_indexer:_load:183 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:10:26.461 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 21:10:26.464 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 21:10:26.464 | INFO     | models.dialog_model:train_initial:81 - Обучение на 220 примерах...
+2026-04-17 21:10:26.464 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:10:26.465 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 21:10:26.465 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:10:26.465379
+2026-04-17 21:10:26.471 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 21:10:27.628 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 21:10:38.791 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'библиотека
+найти в книгах: Раскольников'
+2026-04-17 21:10:57.886 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'библиотека'
+2026-04-17 21:11:08.366 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'найти в книгах: Раскольников'
+2026-04-17 21:11:41.980 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 21:11:42.011 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:11:42.020 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_211142.pkl
+2026-04-17 21:11:42.025 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 88 записей, 0.04 MB
+2026-04-17 21:11:43.617 | INFO     | core.course_indexer:save:196 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:11:43.795 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 21:14:15.183 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 21:14:15.184 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 21:14:15.184 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:14:15.184 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 21:14:15.184 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 21:14:17.752 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 88 записей
+2026-04-17 21:14:17.966 | INFO     | core.course_indexer:_load:193 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:14:17.998 | INFO     | models.dialog_model:load:161 - Загружено 224 знаний
+2026-04-17 21:14:18.000 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:14:18.002 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 88 записей
+2026-04-17 21:14:18.014 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:14:18.243 | INFO     | core.course_indexer:_load:193 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:14:18.243 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 21:14:18.246 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 21:14:18.247 | INFO     | models.dialog_model:train_initial:81 - Обучение на 224 примерах...
+2026-04-17 21:14:18.247 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:14:18.247 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 21:14:18.247 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:14:18.247716
+2026-04-17 21:14:18.249 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 21:14:19.117 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 21:14:30.751 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'найти в книгах: Раскольников'
+2026-04-17 21:14:38.534 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'найти в книгах: Татьяна Онегин'
+2026-04-17 21:14:44.861 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'найти в книгах: дебет кредит'
+2026-04-17 21:14:55.657 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 21:14:55.679 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:14:55.682 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_211455.pkl
+2026-04-17 21:14:55.688 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 88 записей, 0.04 MB
+2026-04-17 21:14:57.345 | INFO     | core.course_indexer:save:206 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:14:57.346 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 21:18:57.152 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 21:18:57.153 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 21:18:57.153 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:18:57.153 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 21:18:57.154 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 21:18:59.619 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 88 записей
+2026-04-17 21:18:59.846 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:18:59.878 | INFO     | models.dialog_model:load:161 - Загружено 224 знаний
+2026-04-17 21:18:59.880 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:18:59.882 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 88 записей
+2026-04-17 21:18:59.893 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:19:00.112 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:19:00.112 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 21:19:00.115 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 21:19:00.115 | INFO     | models.dialog_model:train_initial:81 - Обучение на 224 примерах...
+2026-04-17 21:19:00.116 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:19:00.116 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 21:19:00.116 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:19:00.116509
+2026-04-17 21:19:00.122 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 21:19:00.943 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 21:19:15.515 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'библиотека'
+2026-04-17 21:19:51.550 | INFO     | __main__:_safe_add_knowledge:132 - Авто-переобучение...
+2026-04-17 21:19:51.550 | INFO     | models.dialog_model:train_initial:81 - Обучение на 225 примерах...
+2026-04-17 21:19:51.550 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:19:54.944 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'Найти в книгах: Раскольников'
+2026-04-17 21:21:19.029 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 21:21:19.074 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:21:19.084 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_212119.pkl
+2026-04-17 21:21:19.095 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 91 записей, 0.04 MB
+2026-04-17 21:21:20.378 | INFO     | core.course_indexer:save:209 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:21:20.431 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 21:29:28.474 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 21:29:28.475 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 21:29:28.476 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:29:28.476 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 21:29:28.476 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 21:29:32.440 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 91 записей
+2026-04-17 21:29:32.697 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:29:32.732 | INFO     | models.dialog_model:load:161 - Загружено 227 знаний
+2026-04-17 21:29:32.734 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:29:32.736 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 91 записей
+2026-04-17 21:29:32.747 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:29:33.021 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:29:33.023 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 21:29:33.028 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 21:29:33.028 | INFO     | models.dialog_model:train_initial:81 - Обучение на 227 примерах...
+2026-04-17 21:29:33.028 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:29:33.029 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 21:29:33.029 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:29:33.029551
+2026-04-17 21:29:33.032 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 21:29:34.039 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 21:31:19.814 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'расскажи про монте-джиберто'
+2026-04-17 21:31:54.199 | INFO     | __main__:process_user_input:192 - 📩 Вопрос: 'что такое петритоли?'
+2026-04-17 21:32:30.036 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 21:32:30.064 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:32:30.077 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_213230.pkl
+2026-04-17 21:32:30.083 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 92 записей, 0.04 MB
+2026-04-17 21:32:31.216 | INFO     | core.course_indexer:save:209 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:32:31.237 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 21:33:28.544 | INFO     | __main__:main:390 - ==================================================
+2026-04-17 21:33:28.544 | INFO     | __main__:main:391 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 21:33:28.545 | INFO     | __main__:main:392 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:33:28.545 | INFO     | __main__:main:393 - ==================================================
+2026-04-17 21:33:28.545 | INFO     | __main__:__init__:43 - Инициализация AI Assistant...
+2026-04-17 21:33:30.805 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 92 записей
+2026-04-17 21:33:31.002 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:33:31.033 | INFO     | models.dialog_model:load:161 - Загружено 228 знаний
+2026-04-17 21:33:31.035 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:33:31.037 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 92 записей
+2026-04-17 21:33:31.050 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:33:31.277 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:33:31.277 | INFO     | __main__:_load_data:91 - Данные успешно загружены
+2026-04-17 21:33:31.282 | INFO     | __main__:_init_base_knowledge:118 - Начинаю начальное обучение...
+2026-04-17 21:33:31.282 | INFO     | models.dialog_model:train_initial:81 - Обучение на 228 примерах...
+2026-04-17 21:33:31.283 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:33:31.283 | INFO     | __main__:__init__:82 - AI Assistant готов к работе
+2026-04-17 21:33:31.284 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:33:31.284580
+2026-04-17 21:33:31.287 | INFO     | __main__:start_monitoring:360 - Мониторинг и автообучение запущены
+2026-04-17 21:33:32.216 | INFO     | __main__:run:380 - Запуск...
+2026-04-17 21:36:34.573 | INFO     | __main__:stop:363 - Остановка...
+2026-04-17 21:36:34.603 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:36:34.619 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_213634.pkl
+2026-04-17 21:36:34.628 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 99 записей, 0.04 MB
+2026-04-17 21:36:35.881 | INFO     | core.course_indexer:save:209 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:36:35.881 | INFO     | __main__:stop:374 - Готово.
+2026-04-17 21:46:21.113 | INFO     | __main__:main:403 - ==================================================
+2026-04-17 21:46:21.113 | INFO     | __main__:main:404 - AI Assistant v2.0 (Human-like Dialog + Library)
+2026-04-17 21:46:21.113 | INFO     | __main__:main:405 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:46:21.113 | INFO     | __main__:main:406 - ==================================================
+2026-04-17 21:46:21.114 | INFO     | __main__:__init__:44 - Инициализация AI Assistant...
+2026-04-17 21:46:23.809 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 99 записей
+2026-04-17 21:46:24.057 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:46:24.090 | INFO     | models.dialog_model:load:161 - Загружено 235 знаний
+2026-04-17 21:46:24.092 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:46:24.094 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 99 записей
+2026-04-17 21:46:24.107 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:46:24.328 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:46:24.329 | INFO     | __main__:_load_data:93 - Данные успешно загружены
+2026-04-17 21:46:24.334 | INFO     | __main__:_init_base_knowledge:120 - Начинаю начальное обучение...
+2026-04-17 21:46:24.335 | INFO     | models.dialog_model:train_initial:81 - Обучение на 235 примерах...
+2026-04-17 21:46:24.335 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:46:24.336 | INFO     | __main__:__init__:84 - AI Assistant готов к работе
+2026-04-17 21:46:24.336 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:46:24.336849
+2026-04-17 21:46:24.340 | INFO     | __main__:start_monitoring:373 - Мониторинг и автообучение запущены
+2026-04-17 21:46:25.197 | INFO     | __main__:run:393 - Запуск...
+2026-04-17 21:46:46.039 | INFO     | __main__:_safe_add_knowledge:134 - Авто-переобучение...
+2026-04-17 21:46:46.039 | INFO     | models.dialog_model:train_initial:81 - Обучение на 240 примерах...
+2026-04-17 21:46:46.039 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:46:48.140 | INFO     | __main__:process_user_input:194 - 📩 Вопрос: 'привет, что такое луна?'
+2026-04-17 21:47:09.242 | INFO     | __main__:stop:376 - Остановка...
+2026-04-17 21:47:09.272 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:47:09.278 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_214709.pkl
+2026-04-17 21:47:09.284 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 105 записей, 0.05 MB
+2026-04-17 21:47:10.437 | INFO     | core.course_indexer:save:209 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:47:10.439 | INFO     | __main__:stop:387 - Готово.
+2026-04-17 21:55:13.923 | INFO     | __main__:main:421 - ==================================================
+2026-04-17 21:55:13.923 | INFO     | __main__:main:422 - AI Assistant v2.1 (Human-like Dialog + Library + Web)
+2026-04-17 21:55:13.924 | INFO     | __main__:main:423 - Device: cpu | RAM Limit: 6000MB
+2026-04-17 21:55:13.924 | INFO     | __main__:main:424 - ==================================================
+2026-04-17 21:55:13.924 | INFO     | __main__:__init__:46 - Инициализация AI Assistant v2.1...
+2026-04-17 21:55:16.522 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:55:16.525 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:55:16.534 | INFO     | core.conversation_memory:load:79 - 🧠 Память загружена: 10 сообщений, 0 чисел
+2026-04-17 21:55:16.748 | INFO     | core.course_indexer:_load:196 - 📦 Индекс загружен: 20000 чанков
+2026-04-17 21:55:16.748 | INFO     | __main__:_load_data:101 - Данные успешно загружены
+2026-04-17 21:55:16.750 | INFO     | __main__:_init_base_knowledge:129 - Начинаю начальное обучение...
+2026-04-17 21:55:16.750 | INFO     | models.dialog_model:train_initial:81 - Обучение на 10 примерах...
+2026-04-17 21:55:16.750 | INFO     | models.dialog_model:train_initial:82 - Обучение завершено (базовый режим)
+2026-04-17 21:55:16.750 | INFO     | __main__:__init__:92 - AI Assistant готов к работе
+2026-04-17 21:55:16.750 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-17 21:55:16.750957
+2026-04-17 21:55:16.753 | INFO     | __main__:start_monitoring:390 - Мониторинг и автообучение запущены
+2026-04-17 21:55:17.582 | INFO     | __main__:run:411 - Запуск...
+2026-04-17 21:55:43.152 | INFO     | __main__:process_user_input:203 - 📩 Вопрос: 'что такое стартовая площадка?'
+2026-04-17 21:55:43.153 | INFO     | core.conversation_memory:extract_context:52 - 💡 Запомнил name: площадка?
+2026-04-17 21:56:03.718 | INFO     | __main__:stop:393 - Остановка...
+2026-04-17 21:56:03.724 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-17 21:56:03.728 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260417_215603.pkl
+2026-04-17 21:56:03.730 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 10 записей, 0.00 MB
+2026-04-17 21:56:04.582 | INFO     | core.course_indexer:save:209 - 💾 Индекс сохранён: 20000 чанков
+2026-04-17 21:56:04.584 | INFO     | __main__:stop:405 - Готово.

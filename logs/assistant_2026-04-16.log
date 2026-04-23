@@ -1,0 +1,408 @@
+2026-04-16 19:32:30.781 | INFO     | __main__:main:220 - ==================================================
+2026-04-16 19:32:30.782 | INFO     | __main__:main:221 - AI Assistant для повышения продуктивности
+2026-04-16 19:32:30.782 | INFO     | __main__:main:222 - Система: cpu
+2026-04-16 19:32:30.782 | INFO     | __main__:main:223 - Память: 6000MB
+2026-04-16 19:32:30.783 | INFO     | __main__:main:224 - ==================================================
+2026-04-16 19:32:30.783 | INFO     | __main__:__init__:25 - Инициализация AI Assistant...
+2026-04-16 19:32:30.784 | INFO     | __main__:_load_data:51 - Данные загружены
+2026-04-16 19:32:30.785 | INFO     | __main__:_init_base_knowledge:75 - Начинаю начальное обучение...
+2026-04-16 19:32:30.785 | INFO     | models.dialog_model:train_initial:242 - Обучение на 10 примерах...
+2026-04-16 19:32:33.135 | INFO     | models.dialog_model:train_initial:275 - Epoch 1/20 - Train Loss: 4.3280, Val Loss: 4.2417
+2026-04-16 19:32:33.309 | INFO     | models.dialog_model:train_initial:275 - Epoch 2/20 - Train Loss: 4.3169, Val Loss: 4.2419
+2026-04-16 19:32:33.474 | INFO     | models.dialog_model:train_initial:275 - Epoch 3/20 - Train Loss: 4.3111, Val Loss: 4.2420
+2026-04-16 19:32:33.638 | INFO     | models.dialog_model:train_initial:275 - Epoch 4/20 - Train Loss: 4.3042, Val Loss: 4.2421
+2026-04-16 19:32:33.807 | INFO     | models.dialog_model:train_initial:275 - Epoch 5/20 - Train Loss: 4.2930, Val Loss: 4.2422
+2026-04-16 19:32:33.980 | INFO     | models.dialog_model:train_initial:275 - Epoch 6/20 - Train Loss: 4.2918, Val Loss: 4.2423
+2026-04-16 19:32:33.981 | INFO     | models.dialog_model:train_initial:286 - Early stopping triggered
+2026-04-16 19:32:34.012 | INFO     | models.dialog_model:train_initial:291 - Обучение завершено
+2026-04-16 19:32:34.012 | INFO     | __main__:__init__:44 - AI Assistant инициализирован
+2026-04-16 19:32:34.013 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 19:32:34.013205
+2026-04-16 19:32:34.013 | INFO     | __main__:start_monitoring:163 - Мониторинг запущен
+2026-04-16 19:32:35.198 | INFO     | __main__:run:192 - Запуск AI Assistant...
+2026-04-16 19:35:55.759 | INFO     | __main__:signal_handler:231 - Получен сигнал завершения
+2026-04-16 19:35:55.760 | INFO     | __main__:stop:167 - Остановка AI Assistant...
+2026-04-16 19:35:55.764 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:35:55.779 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_193555.pkl
+2026-04-16 19:35:55.779 | INFO     | __main__:stop:175 - AI Assistant остановлен
+2026-04-16 19:36:30.487 | INFO     | __main__:main:220 - ==================================================
+2026-04-16 19:36:30.488 | INFO     | __main__:main:221 - AI Assistant для повышения продуктивности
+2026-04-16 19:36:30.488 | INFO     | __main__:main:222 - Система: cpu
+2026-04-16 19:36:30.488 | INFO     | __main__:main:223 - Память: 6000MB
+2026-04-16 19:36:30.488 | INFO     | __main__:main:224 - ==================================================
+2026-04-16 19:36:30.489 | INFO     | __main__:__init__:25 - Инициализация AI Assistant...
+2026-04-16 19:36:30.505 | INFO     | models.dialog_model:load:354 - Диалоговая система загружена
+2026-04-16 19:36:30.523 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:36:30.524 | INFO     | __main__:_load_data:51 - Данные загружены
+2026-04-16 19:36:30.524 | INFO     | __main__:_init_base_knowledge:75 - Начинаю начальное обучение...
+2026-04-16 19:36:30.524 | INFO     | models.dialog_model:train_initial:242 - Обучение на 20 примерах...
+2026-04-16 19:36:32.378 | INFO     | models.dialog_model:train_initial:275 - Epoch 1/20 - Train Loss: 4.3230, Val Loss: 4.3305
+2026-04-16 19:36:32.651 | INFO     | models.dialog_model:train_initial:275 - Epoch 2/20 - Train Loss: 4.3176, Val Loss: 4.3260
+2026-04-16 19:36:32.913 | INFO     | models.dialog_model:train_initial:275 - Epoch 3/20 - Train Loss: 4.3176, Val Loss: 4.3215
+2026-04-16 19:36:33.172 | INFO     | models.dialog_model:train_initial:275 - Epoch 4/20 - Train Loss: 4.2977, Val Loss: 4.3170
+2026-04-16 19:36:33.467 | INFO     | models.dialog_model:train_initial:275 - Epoch 5/20 - Train Loss: 4.2971, Val Loss: 4.3125
+2026-04-16 19:36:33.743 | INFO     | models.dialog_model:train_initial:275 - Epoch 6/20 - Train Loss: 4.2908, Val Loss: 4.3080
+2026-04-16 19:36:34.012 | INFO     | models.dialog_model:train_initial:275 - Epoch 7/20 - Train Loss: 4.2863, Val Loss: 4.3035
+2026-04-16 19:36:34.263 | INFO     | models.dialog_model:train_initial:275 - Epoch 8/20 - Train Loss: 4.2818, Val Loss: 4.2990
+2026-04-16 19:36:34.519 | INFO     | models.dialog_model:train_initial:275 - Epoch 9/20 - Train Loss: 4.2691, Val Loss: 4.2945
+2026-04-16 19:36:34.785 | INFO     | models.dialog_model:train_initial:275 - Epoch 10/20 - Train Loss: 4.2677, Val Loss: 4.2900
+2026-04-16 19:36:35.053 | INFO     | models.dialog_model:train_initial:275 - Epoch 11/20 - Train Loss: 4.2604, Val Loss: 4.2855
+2026-04-16 19:36:35.332 | INFO     | models.dialog_model:train_initial:275 - Epoch 12/20 - Train Loss: 4.2608, Val Loss: 4.2810
+2026-04-16 19:36:35.600 | INFO     | models.dialog_model:train_initial:275 - Epoch 13/20 - Train Loss: 4.2514, Val Loss: 4.2765
+2026-04-16 19:36:35.881 | INFO     | models.dialog_model:train_initial:275 - Epoch 14/20 - Train Loss: 4.2381, Val Loss: 4.2720
+2026-04-16 19:36:36.129 | INFO     | models.dialog_model:train_initial:275 - Epoch 15/20 - Train Loss: 4.2368, Val Loss: 4.2675
+2026-04-16 19:36:36.420 | INFO     | models.dialog_model:train_initial:275 - Epoch 16/20 - Train Loss: 4.2397, Val Loss: 4.2630
+2026-04-16 19:36:36.703 | INFO     | models.dialog_model:train_initial:275 - Epoch 17/20 - Train Loss: 4.2304, Val Loss: 4.2584
+2026-04-16 19:36:36.949 | INFO     | models.dialog_model:train_initial:275 - Epoch 18/20 - Train Loss: 4.2169, Val Loss: 4.2539
+2026-04-16 19:36:37.199 | INFO     | models.dialog_model:train_initial:275 - Epoch 19/20 - Train Loss: 4.2125, Val Loss: 4.2494
+2026-04-16 19:36:37.460 | INFO     | models.dialog_model:train_initial:275 - Epoch 20/20 - Train Loss: 4.2098, Val Loss: 4.2448
+2026-04-16 19:36:37.509 | INFO     | models.dialog_model:train_initial:291 - Обучение завершено
+2026-04-16 19:36:37.509 | INFO     | __main__:__init__:44 - AI Assistant инициализирован
+2026-04-16 19:36:37.510 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 19:36:37.510212
+2026-04-16 19:36:37.510 | INFO     | __main__:start_monitoring:163 - Мониторинг запущен
+2026-04-16 19:36:37.966 | ERROR    | __main__:main:242 - Critical error: 'AssistantWindow' object has no attribute '_show_windows'
+2026-04-16 19:36:37.967 | INFO     | __main__:stop:167 - Остановка AI Assistant...
+2026-04-16 19:36:37.971 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:36:37.973 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_193637.pkl
+2026-04-16 19:36:37.973 | INFO     | __main__:stop:175 - AI Assistant остановлен
+2026-04-16 19:41:01.098 | INFO     | __main__:main:220 - ==================================================
+2026-04-16 19:41:01.099 | INFO     | __main__:main:221 - AI Assistant для повышения продуктивности
+2026-04-16 19:41:01.099 | INFO     | __main__:main:222 - Система: cpu
+2026-04-16 19:41:01.099 | INFO     | __main__:main:223 - Память: 6000MB
+2026-04-16 19:41:01.100 | INFO     | __main__:main:224 - ==================================================
+2026-04-16 19:41:01.100 | INFO     | __main__:__init__:25 - Инициализация AI Assistant...
+2026-04-16 19:41:01.116 | INFO     | models.dialog_model:load:354 - Диалоговая система загружена
+2026-04-16 19:41:01.119 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:41:01.119 | INFO     | __main__:_load_data:51 - Данные загружены
+2026-04-16 19:41:01.121 | INFO     | __main__:_init_base_knowledge:75 - Начинаю начальное обучение...
+2026-04-16 19:41:01.121 | INFO     | models.dialog_model:train_initial:242 - Обучение на 30 примерах...
+2026-04-16 19:41:03.026 | INFO     | models.dialog_model:train_initial:275 - Epoch 1/20 - Train Loss: 4.3212, Val Loss: 4.3130
+2026-04-16 19:41:03.429 | INFO     | models.dialog_model:train_initial:275 - Epoch 2/20 - Train Loss: 4.3120, Val Loss: 4.3059
+2026-04-16 19:41:03.833 | INFO     | models.dialog_model:train_initial:275 - Epoch 3/20 - Train Loss: 4.3034, Val Loss: 4.2993
+2026-04-16 19:41:04.239 | INFO     | models.dialog_model:train_initial:275 - Epoch 4/20 - Train Loss: 4.2927, Val Loss: 4.2920
+2026-04-16 19:41:04.603 | INFO     | models.dialog_model:train_initial:275 - Epoch 5/20 - Train Loss: 4.2843, Val Loss: 4.2849
+2026-04-16 19:41:04.999 | INFO     | models.dialog_model:train_initial:275 - Epoch 6/20 - Train Loss: 4.2756, Val Loss: 4.2777
+2026-04-16 19:41:05.409 | INFO     | models.dialog_model:train_initial:275 - Epoch 7/20 - Train Loss: 4.2630, Val Loss: 4.2705
+2026-04-16 19:41:05.810 | INFO     | models.dialog_model:train_initial:275 - Epoch 8/20 - Train Loss: 4.2473, Val Loss: 4.2632
+2026-04-16 19:41:06.220 | INFO     | models.dialog_model:train_initial:275 - Epoch 9/20 - Train Loss: 4.2296, Val Loss: 4.2558
+2026-04-16 19:41:06.596 | INFO     | models.dialog_model:train_initial:275 - Epoch 10/20 - Train Loss: 4.2224, Val Loss: 4.2482
+2026-04-16 19:41:07.010 | INFO     | models.dialog_model:train_initial:275 - Epoch 11/20 - Train Loss: 4.2093, Val Loss: 4.2407
+2026-04-16 19:41:07.396 | INFO     | models.dialog_model:train_initial:275 - Epoch 12/20 - Train Loss: 4.2053, Val Loss: 4.2333
+2026-04-16 19:41:07.788 | INFO     | models.dialog_model:train_initial:275 - Epoch 13/20 - Train Loss: 4.1950, Val Loss: 4.2257
+2026-04-16 19:41:08.193 | INFO     | models.dialog_model:train_initial:275 - Epoch 14/20 - Train Loss: 4.1818, Val Loss: 4.2176
+2026-04-16 19:41:08.573 | INFO     | models.dialog_model:train_initial:275 - Epoch 15/20 - Train Loss: 4.1870, Val Loss: 4.2098
+2026-04-16 19:41:08.936 | INFO     | models.dialog_model:train_initial:275 - Epoch 16/20 - Train Loss: 4.1652, Val Loss: 4.2015
+2026-04-16 19:41:09.327 | INFO     | models.dialog_model:train_initial:275 - Epoch 17/20 - Train Loss: 4.1562, Val Loss: 4.1935
+2026-04-16 19:41:09.696 | INFO     | models.dialog_model:train_initial:275 - Epoch 18/20 - Train Loss: 4.1435, Val Loss: 4.1858
+2026-04-16 19:41:10.071 | INFO     | models.dialog_model:train_initial:275 - Epoch 19/20 - Train Loss: 4.1403, Val Loss: 4.1775
+2026-04-16 19:41:10.465 | INFO     | models.dialog_model:train_initial:275 - Epoch 20/20 - Train Loss: 4.1245, Val Loss: 4.1686
+2026-04-16 19:41:10.506 | INFO     | models.dialog_model:train_initial:291 - Обучение завершено
+2026-04-16 19:41:10.506 | INFO     | __main__:__init__:44 - AI Assistant инициализирован
+2026-04-16 19:41:10.506 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 19:41:10.506826
+2026-04-16 19:41:10.507 | INFO     | __main__:start_monitoring:163 - Мониторинг запущен
+2026-04-16 19:41:10.982 | ERROR    | __main__:main:242 - Critical error: 'AssistantWindow' object has no attribute '_train_mode'
+2026-04-16 19:41:10.983 | INFO     | __main__:stop:167 - Остановка AI Assistant...
+2026-04-16 19:41:10.986 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:41:10.988 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_194110.pkl
+2026-04-16 19:41:10.988 | INFO     | __main__:stop:175 - AI Assistant остановлен
+2026-04-16 19:44:00.790 | INFO     | __main__:main:220 - ==================================================
+2026-04-16 19:44:00.791 | INFO     | __main__:main:221 - AI Assistant для повышения продуктивности
+2026-04-16 19:44:00.791 | INFO     | __main__:main:222 - Система: cpu
+2026-04-16 19:44:00.791 | INFO     | __main__:main:223 - Память: 6000MB
+2026-04-16 19:44:00.791 | INFO     | __main__:main:224 - ==================================================
+2026-04-16 19:44:00.791 | INFO     | __main__:__init__:25 - Инициализация AI Assistant...
+2026-04-16 19:44:00.811 | INFO     | models.dialog_model:load:354 - Диалоговая система загружена
+2026-04-16 19:44:00.813 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:44:00.813 | INFO     | __main__:_load_data:51 - Данные загружены
+2026-04-16 19:44:00.813 | INFO     | __main__:_init_base_knowledge:75 - Начинаю начальное обучение...
+2026-04-16 19:44:00.814 | INFO     | models.dialog_model:train_initial:242 - Обучение на 40 примерах...
+2026-04-16 19:44:02.854 | INFO     | models.dialog_model:train_initial:275 - Epoch 1/20 - Train Loss: 4.3492, Val Loss: 4.3455
+2026-04-16 19:44:03.360 | INFO     | models.dialog_model:train_initial:275 - Epoch 2/20 - Train Loss: 4.3422, Val Loss: 4.3381
+2026-04-16 19:44:03.870 | INFO     | models.dialog_model:train_initial:275 - Epoch 3/20 - Train Loss: 4.3217, Val Loss: 4.3301
+2026-04-16 19:44:04.347 | INFO     | models.dialog_model:train_initial:275 - Epoch 4/20 - Train Loss: 4.3113, Val Loss: 4.3222
+2026-04-16 19:44:04.828 | INFO     | models.dialog_model:train_initial:275 - Epoch 5/20 - Train Loss: 4.2997, Val Loss: 4.3144
+2026-04-16 19:44:05.321 | INFO     | models.dialog_model:train_initial:275 - Epoch 6/20 - Train Loss: 4.2803, Val Loss: 4.3063
+2026-04-16 19:44:05.799 | INFO     | models.dialog_model:train_initial:275 - Epoch 7/20 - Train Loss: 4.2728, Val Loss: 4.2985
+2026-04-16 19:44:06.293 | INFO     | models.dialog_model:train_initial:275 - Epoch 8/20 - Train Loss: 4.2648, Val Loss: 4.2903
+2026-04-16 19:44:06.774 | INFO     | models.dialog_model:train_initial:275 - Epoch 9/20 - Train Loss: 4.2541, Val Loss: 4.2823
+2026-04-16 19:44:07.308 | INFO     | models.dialog_model:train_initial:275 - Epoch 10/20 - Train Loss: 4.2418, Val Loss: 4.2736
+2026-04-16 19:44:07.830 | INFO     | models.dialog_model:train_initial:275 - Epoch 11/20 - Train Loss: 4.2342, Val Loss: 4.2652
+2026-04-16 19:44:08.305 | INFO     | models.dialog_model:train_initial:275 - Epoch 12/20 - Train Loss: 4.2183, Val Loss: 4.2570
+2026-04-16 19:44:08.811 | INFO     | models.dialog_model:train_initial:275 - Epoch 13/20 - Train Loss: 4.2076, Val Loss: 4.2487
+2026-04-16 19:44:09.291 | INFO     | models.dialog_model:train_initial:275 - Epoch 14/20 - Train Loss: 4.1942, Val Loss: 4.2406
+2026-04-16 19:44:09.769 | INFO     | models.dialog_model:train_initial:275 - Epoch 15/20 - Train Loss: 4.1830, Val Loss: 4.2323
+2026-04-16 19:44:10.204 | INFO     | models.dialog_model:train_initial:275 - Epoch 16/20 - Train Loss: 4.1742, Val Loss: 4.2241
+2026-04-16 19:44:10.720 | INFO     | models.dialog_model:train_initial:275 - Epoch 17/20 - Train Loss: 4.1598, Val Loss: 4.2154
+2026-04-16 19:44:11.206 | INFO     | models.dialog_model:train_initial:275 - Epoch 18/20 - Train Loss: 4.1517, Val Loss: 4.2068
+2026-04-16 19:44:11.785 | INFO     | models.dialog_model:train_initial:275 - Epoch 19/20 - Train Loss: 4.1318, Val Loss: 4.1983
+2026-04-16 19:44:12.264 | INFO     | models.dialog_model:train_initial:275 - Epoch 20/20 - Train Loss: 4.1355, Val Loss: 4.1896
+2026-04-16 19:44:12.306 | INFO     | models.dialog_model:train_initial:291 - Обучение завершено
+2026-04-16 19:44:12.306 | INFO     | __main__:__init__:44 - AI Assistant инициализирован
+2026-04-16 19:44:12.307 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 19:44:12.307174
+2026-04-16 19:44:12.307 | INFO     | __main__:start_monitoring:163 - Мониторинг запущен
+2026-04-16 19:44:12.866 | INFO     | __main__:run:192 - Запуск AI Assistant...
+2026-04-16 19:49:08.783 | INFO     | __main__:signal_handler:231 - Получен сигнал завершения
+2026-04-16 19:49:08.784 | INFO     | __main__:stop:167 - Остановка AI Assistant...
+2026-04-16 19:49:08.788 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:49:08.799 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_194908.pkl
+2026-04-16 19:49:08.799 | INFO     | __main__:stop:175 - AI Assistant остановлен
+2026-04-16 19:49:14.921 | INFO     | __main__:main:226 - ==================================================
+2026-04-16 19:49:14.922 | INFO     | __main__:main:227 - AI Assistant для повышения продуктивности
+2026-04-16 19:49:14.922 | INFO     | __main__:main:228 - Система: cpu
+2026-04-16 19:49:14.922 | INFO     | __main__:main:229 - Память: 6000MB
+2026-04-16 19:49:14.923 | INFO     | __main__:main:230 - ==================================================
+2026-04-16 19:49:14.923 | INFO     | __main__:__init__:25 - Инициализация AI Assistant...
+2026-04-16 19:49:14.941 | INFO     | models.dialog_model:load:392 - Диалоговая система загружена
+2026-04-16 19:49:14.943 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:49:14.943 | INFO     | __main__:_load_data:51 - Данные загружены
+2026-04-16 19:49:14.944 | INFO     | __main__:_init_base_knowledge:81 - Начинаю начальное обучение...
+2026-04-16 19:49:14.944 | INFO     | models.dialog_model:train_initial:242 - Обучение на 56 примерах...
+2026-04-16 19:49:17.202 | INFO     | models.dialog_model:train_initial:275 - Epoch 1/20 - Train Loss: 4.7380, Val Loss: 4.7176
+2026-04-16 19:49:17.887 | INFO     | models.dialog_model:train_initial:275 - Epoch 2/20 - Train Loss: 4.7236, Val Loss: 4.7045
+2026-04-16 19:49:18.566 | INFO     | models.dialog_model:train_initial:275 - Epoch 3/20 - Train Loss: 4.7093, Val Loss: 4.6925
+2026-04-16 19:49:19.273 | INFO     | models.dialog_model:train_initial:275 - Epoch 4/20 - Train Loss: 4.6931, Val Loss: 4.6794
+2026-04-16 19:49:20.030 | INFO     | models.dialog_model:train_initial:275 - Epoch 5/20 - Train Loss: 4.6788, Val Loss: 4.6667
+2026-04-16 19:49:20.727 | INFO     | models.dialog_model:train_initial:275 - Epoch 6/20 - Train Loss: 4.6610, Val Loss: 4.6539
+2026-04-16 19:49:21.398 | INFO     | models.dialog_model:train_initial:275 - Epoch 7/20 - Train Loss: 4.6486, Val Loss: 4.6410
+2026-04-16 19:49:22.058 | INFO     | models.dialog_model:train_initial:275 - Epoch 8/20 - Train Loss: 4.6348, Val Loss: 4.6274
+2026-04-16 19:49:22.761 | INFO     | models.dialog_model:train_initial:275 - Epoch 9/20 - Train Loss: 4.6178, Val Loss: 4.6134
+2026-04-16 19:49:23.507 | INFO     | models.dialog_model:train_initial:275 - Epoch 10/20 - Train Loss: 4.6018, Val Loss: 4.5997
+2026-04-16 19:49:24.229 | INFO     | models.dialog_model:train_initial:275 - Epoch 11/20 - Train Loss: 4.5847, Val Loss: 4.5861
+2026-04-16 19:49:24.963 | INFO     | models.dialog_model:train_initial:275 - Epoch 12/20 - Train Loss: 4.5758, Val Loss: 4.5724
+2026-04-16 19:49:25.758 | INFO     | models.dialog_model:train_initial:275 - Epoch 13/20 - Train Loss: 4.5619, Val Loss: 4.5583
+2026-04-16 19:49:26.435 | INFO     | models.dialog_model:train_initial:275 - Epoch 14/20 - Train Loss: 4.5374, Val Loss: 4.5441
+2026-04-16 19:49:27.127 | INFO     | models.dialog_model:train_initial:275 - Epoch 15/20 - Train Loss: 4.5138, Val Loss: 4.5292
+2026-04-16 19:49:27.839 | INFO     | models.dialog_model:train_initial:275 - Epoch 16/20 - Train Loss: 4.5119, Val Loss: 4.5147
+2026-04-16 19:49:28.549 | INFO     | models.dialog_model:train_initial:275 - Epoch 17/20 - Train Loss: 4.4812, Val Loss: 4.4991
+2026-04-16 19:49:29.228 | INFO     | models.dialog_model:train_initial:275 - Epoch 18/20 - Train Loss: 4.4508, Val Loss: 4.4826
+2026-04-16 19:49:29.934 | INFO     | models.dialog_model:train_initial:275 - Epoch 19/20 - Train Loss: 4.4509, Val Loss: 4.4650
+2026-04-16 19:49:30.645 | INFO     | models.dialog_model:train_initial:275 - Epoch 20/20 - Train Loss: 4.4090, Val Loss: 4.4434
+2026-04-16 19:49:30.694 | INFO     | models.dialog_model:train_initial:291 - Обучение завершено
+2026-04-16 19:49:30.694 | INFO     | __main__:__init__:44 - AI Assistant инициализирован
+2026-04-16 19:49:30.694 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 19:49:30.694766
+2026-04-16 19:49:30.695 | INFO     | __main__:start_monitoring:169 - Мониторинг запущен
+2026-04-16 19:49:31.230 | INFO     | __main__:run:198 - Запуск AI Assistant...
+2026-04-16 19:53:02.016 | INFO     | __main__:signal_handler:237 - Получен сигнал завершения
+2026-04-16 19:53:02.017 | INFO     | __main__:stop:173 - Остановка AI Assistant...
+2026-04-16 19:53:02.021 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 19:53:02.031 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_195302.pkl
+2026-04-16 19:53:02.031 | INFO     | __main__:stop:181 - AI Assistant остановлен
+2026-04-16 20:11:51.285 | INFO     | __main__:main:274 - ==================================================
+2026-04-16 20:11:51.286 | INFO     | __main__:main:275 - AI Assistant для повышения продуктивности
+2026-04-16 20:11:51.286 | INFO     | __main__:main:276 - Система: cpu
+2026-04-16 20:11:51.286 | INFO     | __main__:main:277 - Память: 6000MB
+2026-04-16 20:11:51.287 | INFO     | __main__:main:278 - ==================================================
+2026-04-16 20:11:51.287 | INFO     | __main__:__init__:19 - Инициализация AI Assistant...
+2026-04-16 20:12:15.746 | INFO     | models.dialog_model:load:392 - Диалоговая система загружена
+2026-04-16 20:12:15.748 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 20:12:15.748 | INFO     | __main__:_load_data:38 - Данные загружены
+2026-04-16 20:12:15.749 | INFO     | __main__:_init_base_knowledge:72 - Начинаю начальное обучение...
+2026-04-16 20:12:15.749 | INFO     | models.dialog_model:train_initial:242 - Обучение на 80 примерах...
+2026-04-16 20:12:16.801 | INFO     | models.dialog_model:train_initial:275 - Epoch 1/20 - Train Loss: 5.1508, Val Loss: 5.1373
+2026-04-16 20:12:17.847 | INFO     | models.dialog_model:train_initial:275 - Epoch 2/20 - Train Loss: 5.1341, Val Loss: 5.1210
+2026-04-16 20:12:18.869 | INFO     | models.dialog_model:train_initial:275 - Epoch 3/20 - Train Loss: 5.1178, Val Loss: 5.1039
+2026-04-16 20:12:19.909 | INFO     | models.dialog_model:train_initial:275 - Epoch 4/20 - Train Loss: 5.1007, Val Loss: 5.0866
+2026-04-16 20:12:20.964 | INFO     | models.dialog_model:train_initial:275 - Epoch 5/20 - Train Loss: 5.0862, Val Loss: 5.0686
+2026-04-16 20:12:22.080 | INFO     | models.dialog_model:train_initial:275 - Epoch 6/20 - Train Loss: 5.0670, Val Loss: 5.0503
+2026-04-16 20:12:23.211 | INFO     | models.dialog_model:train_initial:275 - Epoch 7/20 - Train Loss: 5.0503, Val Loss: 5.0320
+2026-04-16 20:12:24.308 | INFO     | models.dialog_model:train_initial:275 - Epoch 8/20 - Train Loss: 5.0358, Val Loss: 5.0128
+2026-04-16 20:12:25.371 | INFO     | models.dialog_model:train_initial:275 - Epoch 9/20 - Train Loss: 5.0155, Val Loss: 4.9933
+2026-04-16 20:12:26.395 | INFO     | models.dialog_model:train_initial:275 - Epoch 10/20 - Train Loss: 4.9993, Val Loss: 4.9735
+2026-04-16 20:12:27.465 | INFO     | models.dialog_model:train_initial:275 - Epoch 11/20 - Train Loss: 4.9827, Val Loss: 4.9526
+2026-04-16 20:12:28.494 | INFO     | models.dialog_model:train_initial:275 - Epoch 12/20 - Train Loss: 4.9603, Val Loss: 4.9310
+2026-04-16 20:12:29.509 | INFO     | models.dialog_model:train_initial:275 - Epoch 13/20 - Train Loss: 4.9344, Val Loss: 4.9078
+2026-04-16 20:12:30.510 | INFO     | models.dialog_model:train_initial:275 - Epoch 14/20 - Train Loss: 4.9164, Val Loss: 4.8829
+2026-04-16 20:12:31.527 | INFO     | models.dialog_model:train_initial:275 - Epoch 15/20 - Train Loss: 4.8894, Val Loss: 4.8560
+2026-04-16 20:12:32.596 | INFO     | models.dialog_model:train_initial:275 - Epoch 16/20 - Train Loss: 4.8670, Val Loss: 4.8256
+2026-04-16 20:12:33.602 | INFO     | models.dialog_model:train_initial:275 - Epoch 17/20 - Train Loss: 4.8376, Val Loss: 4.7904
+2026-04-16 20:12:34.649 | INFO     | models.dialog_model:train_initial:275 - Epoch 18/20 - Train Loss: 4.7997, Val Loss: 4.7379
+2026-04-16 20:12:35.664 | INFO     | models.dialog_model:train_initial:275 - Epoch 19/20 - Train Loss: 4.7212, Val Loss: 4.6112
+2026-04-16 20:12:36.680 | INFO     | models.dialog_model:train_initial:275 - Epoch 20/20 - Train Loss: 4.6227, Val Loss: 4.5080
+2026-04-16 20:12:36.727 | INFO     | models.dialog_model:train_initial:291 - Обучение завершено
+2026-04-16 20:12:36.727 | INFO     | __main__:__init__:32 - AI Assistant инициализирован
+2026-04-16 20:12:36.728 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 20:12:36.728105
+2026-04-16 20:12:36.729 | INFO     | __main__:start_monitoring:238 - Мониторинг и автообучение запущены
+2026-04-16 20:12:37.531 | INFO     | __main__:run:255 - Запуск AI Assistant...
+2026-04-16 20:13:34.431 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: Вы можете обучить меня: обучить ваш вопрос: правил...
+2026-04-16 20:13:58.681 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 0110 Уровень продуктивности: 106...
+2026-04-16 20:14:56.456 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Owen Studic Owen Coder АЕтсматизация раз...
+2026-04-16 20:15:33.076 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Owen Studic Owen Coder Учение Блаватской...
+2026-04-16 20:15:57.455 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Al Assistant Файл Помощь Al Assistant - ...
+2026-04-16 20:16:56.648 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Owen Studic Owen Coder Ксщей Горыныч сол...
+2026-04-16 20:16:56.649 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Итог Отказ от поездки другую страну В ин...
+2026-04-16 20:17:37.723 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: File Edit Selection View al_assistant [Е...
+2026-04-16 20:17:37.726 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: exit(1) Build with window_monitor:py 292...
+2026-04-16 20:17:37.727 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 57 INFO Автообучение из текста: Al Assis...
+2026-04-16 20:18:16.595 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: = / data 280 def signal_handlerl gui 284...
+2026-04-16 20:18:16.596 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 56 IFO Автообучение из текста: Owen Stud...
+2026-04-16 20:18:55.646 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: Создать новый проект нуля?...
+2026-04-16 20:18:55.646 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: Восстановить из другой ветки или remote?...
+2026-04-16 20:18:55.646 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: Какой именно код нужно реконструировать?...
+2026-04-16 20:18:55.647 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: каким Кодирование Николай должен быть этот проект?...
+2026-04-16 20:18:55.648 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Owen Studic Owen Coder Ксщей Горыныч сол...
+2026-04-16 20:18:55.648 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Кодируйте Свою креативность Был ли код р...
+2026-04-16 20:19:32.554 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: Восстановить из другой ветки uuute?...
+2026-04-16 20:19:32.554 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: = x 280 def signal_handler(sig, frame ) ...
+2026-04-16 20:19:32.555 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: exit(1) Build with 292 293 name main Al ...
+2026-04-16 20:19:32.555 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 55 INFO Автообучение: Восстановить из др...
+2026-04-16 20:20:18.544 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: = / data 280 def signal_handler(sig, fra...
+2026-04-16 20:20:18.545 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 0 PS С: [Users [Nikolai_assistant> pytho...
+2026-04-16 20:20:54.032 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: Bce чаты Чем могу помочь вам сегодня?...
+2026-04-16 20:20:54.033 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: С Алисой (проба 1) Система готова работе...
+2026-04-16 20:21:30.542 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: какой меня процессор?...
+2026-04-16 20:21:30.542 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Новый проект Вижу что: разбор писем коде...
+2026-04-16 20:21:30.543 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Предупреждение UserWlarning про pin_memo...
+2026-04-16 20:21:30.543 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Или ЧТО УМЕ Чем могу помочь вам сегодня...
+2026-04-16 20:22:57.886 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: = / аатят data #ца 244 self rl_agent sav...
+2026-04-16 20:22:57.886 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: protocol 'WM_DELETE WINDON" on_close) ma...
+2026-04-16 20:22:57.887 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 2-pyз-none-any  Whl metadata (10 kB) TIM...
+2026-04-16 20:23:35.825 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: File Edit Selection View al_assistant [Е...
+2026-04-16 20:23:35.826 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: is_running: ъааа try: Ian learning if re...
+2026-04-16 20:23:35.826 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 0 kB) Collecting PyYAML (from easyocr) D...
+2026-04-16 20:23:35.827 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 2-сp314-ср314-win_amd64 Whl metadata (7...
+2026-04-16 20:23:35.827 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 0-руз-none-win_amd64 Whl metadata (5...
+2026-04-16 20:23:52.160 | ERROR    | gui.dialog_window:process_message:145 - Error processing message: index out of range in self
+2026-04-16 20:24:38.851 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: File Edit Selection View al_assistant [Е...
+2026-04-16 20:24:38.852 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: sleep(30) 145 т 146 def process user_inp...
+2026-04-16 20:24:38.853 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: join( 155 {i+1} {и}' for enumerate (wind...
+2026-04-16 20:25:12.486 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Owen Studic Owen Coder chat qwenai c 92b...
+2026-04-16 20:25:12.486 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Алисой (проба 1) Интеграция бизнес-П...
+2026-04-16 20:25:56.395 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: self status_label config(text="Думаю Сам...
+2026-04-16 20:25:56.396 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: except Exception as exc: Перецменобалu e...
+2026-04-16 20:26:30.432 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: мусор обновите фильтрацию main py чаты python Чем ...
+2026-04-16 20:26:30.433 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: Алисой (проба 1) Дополнительно: защита а...
+2026-04-16 20:27:09.785 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: File Edit Selection View al_assistant EX...
+2026-04-16 20:27:09.786 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 38 IFO Автообучение из текста: sleep 30)...
+2026-04-16 20:27:52.676 | INFO     | __main__:auto_learn_from_screen:97 - Автообучение: . Вы можете обучить меня: обучи rl_agent pkl 361 m...
+2026-04-16 20:27:52.677 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: File Edit Selection View al_assistant EX...
+2026-04-16 20:27:52.678 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 12 IFO Автообучение из текста: Owen Stud...
+2026-04-16 20:27:52.678 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: 09 INFO Автообучение из текста: 38 IFO А...
+2026-04-16 20:28:27.779 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: start() Coder оекты Ошибка 2: index out ...
+2026-04-16 20:28:27.780 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: # 1" Сначала uщем базе знанuй (Gыcmpo на...
+2026-04-16 20:28:27.780 | INFO     | __main__:auto_learn_from_screen:108 - Автообучение из текста: lower strip() in user It_lower: Чем могу...
+2026-04-16 20:29:08.501 | INFO     | __main__:signal_handler:281 - Получен сигнал завершения
+2026-04-16 20:29:08.502 | INFO     | __main__:stop:241 - Остановка AI Assistant...
+2026-04-16 20:29:08.525 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 20:29:08.569 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_202908.pkl
+2026-04-16 20:29:08.571 | INFO     | __main__:stop:246 - AI Assistant остановлен
+2026-04-16 20:29:23.429 | INFO     | __main__:main:312 - ==================================================
+2026-04-16 20:29:23.429 | INFO     | __main__:main:313 - AI Assistant для повышения продуктивности
+2026-04-16 20:29:23.430 | INFO     | __main__:main:314 - Система: cpu
+2026-04-16 20:29:23.430 | INFO     | __main__:main:315 - Память: 6000MB
+2026-04-16 20:29:23.430 | INFO     | __main__:main:316 - ==================================================
+2026-04-16 20:29:23.430 | INFO     | __main__:__init__:19 - Инициализация AI Assistant...
+2026-04-16 20:29:25.825 | INFO     | models.dialog_model:load:404 - Диалоговая система загружена
+2026-04-16 20:29:25.844 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 20:29:25.844 | INFO     | __main__:_load_data:38 - Данные загружены
+2026-04-16 20:29:25.845 | INFO     | __main__:_init_base_knowledge:72 - Начинаю начальное обучение...
+2026-04-16 20:29:25.845 | INFO     | models.dialog_model:train_initial:242 - Обучение на 160 примерах...
+2026-04-16 21:08:56.009 | INFO     | __main__:main:402 - ==================================================
+2026-04-16 21:08:56.009 | INFO     | __main__:main:403 - AI Assistant для повышения продуктивности
+2026-04-16 21:08:56.010 | INFO     | __main__:main:404 - Система: cpu
+2026-04-16 21:08:56.010 | INFO     | __main__:main:405 - Память: 6000MB
+2026-04-16 21:08:56.010 | INFO     | __main__:main:406 - ==================================================
+2026-04-16 21:08:56.010 | INFO     | __main__:__init__:28 - Инициализация AI Assistant...
+2026-04-16 21:08:58.469 | INFO     | models.dialog_model:load:441 - Диалоговая система загружена
+2026-04-16 21:08:58.471 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 21:08:58.471 | INFO     | __main__:_load_data:69 - Данные загружены
+2026-04-16 21:08:58.475 | INFO     | __main__:_init_base_knowledge:115 - Начинаю начальное обучение...
+2026-04-16 21:08:58.475 | INFO     | models.dialog_model:train_initial:272 - Обучение на 159 примерах...
+2026-04-16 21:09:00.912 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/20 - Train Loss: 7.2037, Val Loss: 7.2027
+2026-04-16 21:09:03.365 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/20 - Train Loss: 7.1872, Val Loss: 7.1913
+2026-04-16 21:09:05.841 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/20 - Train Loss: 7.1721, Val Loss: 7.1807
+2026-04-16 21:09:08.231 | INFO     | models.dialog_model:train_initial:302 - Epoch 4/20 - Train Loss: 7.1534, Val Loss: 7.1690
+2026-04-16 21:09:10.654 | INFO     | models.dialog_model:train_initial:302 - Epoch 5/20 - Train Loss: 7.1426, Val Loss: 7.1573
+2026-04-16 21:09:13.154 | INFO     | models.dialog_model:train_initial:302 - Epoch 6/20 - Train Loss: 7.1241, Val Loss: 7.1447
+2026-04-16 21:09:15.542 | INFO     | models.dialog_model:train_initial:302 - Epoch 7/20 - Train Loss: 7.1076, Val Loss: 7.1314
+2026-04-16 21:09:17.949 | INFO     | models.dialog_model:train_initial:302 - Epoch 8/20 - Train Loss: 7.0896, Val Loss: 7.1164
+2026-04-16 21:09:20.399 | INFO     | models.dialog_model:train_initial:302 - Epoch 9/20 - Train Loss: 7.0616, Val Loss: 7.0978
+2026-04-16 21:09:22.931 | INFO     | models.dialog_model:train_initial:302 - Epoch 10/20 - Train Loss: 7.0231, Val Loss: 7.0540
+2026-04-16 21:09:25.725 | INFO     | models.dialog_model:train_initial:302 - Epoch 11/20 - Train Loss: 6.9389, Val Loss: 6.9821
+2026-04-16 21:09:28.651 | INFO     | models.dialog_model:train_initial:302 - Epoch 12/20 - Train Loss: 6.7503, Val Loss: 6.8769
+2026-04-16 21:09:31.477 | INFO     | models.dialog_model:train_initial:302 - Epoch 13/20 - Train Loss: 6.5397, Val Loss: 6.7299
+2026-04-16 21:09:34.506 | INFO     | models.dialog_model:train_initial:302 - Epoch 14/20 - Train Loss: 6.3006, Val Loss: 6.6823
+2026-04-16 21:09:37.935 | INFO     | models.dialog_model:train_initial:302 - Epoch 15/20 - Train Loss: 6.1024, Val Loss: 6.6773
+2026-04-16 21:09:40.701 | INFO     | models.dialog_model:train_initial:302 - Epoch 16/20 - Train Loss: 5.9375, Val Loss: 6.6499
+2026-04-16 21:09:43.135 | INFO     | models.dialog_model:train_initial:302 - Epoch 17/20 - Train Loss: 5.8702, Val Loss: 6.6117
+2026-04-16 21:09:45.592 | INFO     | models.dialog_model:train_initial:302 - Epoch 18/20 - Train Loss: 5.7963, Val Loss: 6.5807
+2026-04-16 21:09:48.064 | INFO     | models.dialog_model:train_initial:302 - Epoch 19/20 - Train Loss: 5.7486, Val Loss: 6.5533
+2026-04-16 21:09:50.506 | INFO     | models.dialog_model:train_initial:302 - Epoch 20/20 - Train Loss: 5.6991, Val Loss: 6.5118
+2026-04-16 21:09:50.577 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-16 21:09:50.577 | INFO     | __main__:__init__:58 - AI Assistant инициализирован
+2026-04-16 21:09:50.577 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 21:09:50.577637
+2026-04-16 21:09:50.579 | INFO     | __main__:start_monitoring:354 - Мониторинг и автообучение запущены
+2026-04-16 21:09:51.383 | INFO     | __main__:run:381 - Запуск AI Assistant...
+2026-04-16 21:10:29.219 | INFO     | __main__:_safe_add_knowledge:135 - Авто-переобучение на новых данных...
+2026-04-16 21:10:29.219 | INFO     | models.dialog_model:train_initial:272 - Обучение на 160 примерах...
+2026-04-16 21:10:32.007 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/3 - Train Loss: 7.2092, Val Loss: 7.2043
+2026-04-16 21:10:34.899 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/3 - Train Loss: 7.1913, Val Loss: 7.1942
+2026-04-16 21:10:37.647 | ERROR    | models.dialog_model:get_response:412 - Ошибка генерации: iteration over a 0-d tensor
+2026-04-16 21:10:37.820 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/3 - Train Loss: 7.1764, Val Loss: 7.1840
+2026-04-16 21:10:37.871 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-16 21:14:32.733 | INFO     | __main__:signal_handler:411 - Получен сигнал завершения
+2026-04-16 21:14:32.737 | INFO     | __main__:stop:358 - Остановка AI Assistant...
+2026-04-16 21:14:32.766 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 21:14:32.811 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_211432.pkl
+2026-04-16 21:14:32.821 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 30 записей, 0.01 MB
+2026-04-16 21:14:32.827 | INFO     | __main__:stop:371 - AI Assistant остановлен
+2026-04-16 21:19:30.524 | INFO     | __main__:main:442 - ==================================================
+2026-04-16 21:19:30.525 | INFO     | __main__:main:443 - AI Assistant для повышения продуктивности
+2026-04-16 21:19:30.525 | INFO     | __main__:main:444 - Система: cpu
+2026-04-16 21:19:30.525 | INFO     | __main__:main:445 - Память: 6000MB
+2026-04-16 21:19:30.526 | INFO     | __main__:main:446 - ==================================================
+2026-04-16 21:19:30.526 | INFO     | __main__:__init__:34 - Инициализация AI Assistant...
+2026-04-16 21:19:33.670 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 30 записей
+2026-04-16 21:19:33.705 | INFO     | models.dialog_model:load:441 - Диалоговая система загружена
+2026-04-16 21:19:33.708 | INFO     | learning.rl_agent:load:143 - RL агент загружен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 21:19:33.710 | INFO     | core.knowledge_manager:_load:203 - 📚 База знаний загружена: 30 записей
+2026-04-16 21:19:33.710 | INFO     | __main__:_load_data:78 - Данные успешно загружены
+2026-04-16 21:19:33.713 | INFO     | __main__:_init_base_knowledge:122 - Начинаю начальное обучение...
+2026-04-16 21:19:33.714 | INFO     | models.dialog_model:train_initial:272 - Обучение на 166 примерах...
+2026-04-16 21:19:37.024 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/20 - Train Loss: 7.2289, Val Loss: 7.2165
+2026-04-16 21:19:39.671 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/20 - Train Loss: 7.2127, Val Loss: 7.2041
+2026-04-16 21:19:42.361 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/20 - Train Loss: 7.1941, Val Loss: 7.1921
+2026-04-16 21:19:45.331 | INFO     | models.dialog_model:train_initial:302 - Epoch 4/20 - Train Loss: 7.1758, Val Loss: 7.1795
+2026-04-16 21:19:47.928 | INFO     | models.dialog_model:train_initial:302 - Epoch 5/20 - Train Loss: 7.1581, Val Loss: 7.1649
+2026-04-16 21:19:50.538 | INFO     | models.dialog_model:train_initial:302 - Epoch 6/20 - Train Loss: 7.1381, Val Loss: 7.1516
+2026-04-16 21:19:53.678 | INFO     | models.dialog_model:train_initial:302 - Epoch 7/20 - Train Loss: 7.1211, Val Loss: 7.1375
+2026-04-16 21:19:57.414 | INFO     | models.dialog_model:train_initial:302 - Epoch 8/20 - Train Loss: 7.0869, Val Loss: 7.1211
+2026-04-16 21:20:02.265 | INFO     | models.dialog_model:train_initial:302 - Epoch 9/20 - Train Loss: 7.0631, Val Loss: 7.0701
+2026-04-16 21:20:06.440 | INFO     | models.dialog_model:train_initial:302 - Epoch 10/20 - Train Loss: 6.9723, Val Loss: 6.9736
+2026-04-16 21:20:09.691 | INFO     | models.dialog_model:train_initial:302 - Epoch 11/20 - Train Loss: 6.8674, Val Loss: 6.8353
+2026-04-16 21:20:12.902 | INFO     | models.dialog_model:train_initial:302 - Epoch 12/20 - Train Loss: 6.6877, Val Loss: 6.6363
+2026-04-16 21:20:15.988 | INFO     | models.dialog_model:train_initial:302 - Epoch 13/20 - Train Loss: 6.4571, Val Loss: 6.4528
+2026-04-16 21:20:18.877 | INFO     | models.dialog_model:train_initial:302 - Epoch 14/20 - Train Loss: 5.9784, Val Loss: 6.4374
+2026-04-16 21:20:21.767 | INFO     | models.dialog_model:train_initial:302 - Epoch 15/20 - Train Loss: 5.9378, Val Loss: 6.4167
+2026-04-16 21:20:24.746 | INFO     | models.dialog_model:train_initial:302 - Epoch 16/20 - Train Loss: 5.7703, Val Loss: 6.3826
+2026-04-16 21:20:28.088 | INFO     | models.dialog_model:train_initial:302 - Epoch 17/20 - Train Loss: 5.6230, Val Loss: 6.3524
+2026-04-16 21:20:31.381 | INFO     | models.dialog_model:train_initial:302 - Epoch 18/20 - Train Loss: 5.5827, Val Loss: 6.3189
+2026-04-16 21:20:34.436 | INFO     | models.dialog_model:train_initial:302 - Epoch 19/20 - Train Loss: 5.6191, Val Loss: 6.2945
+2026-04-16 21:20:37.379 | INFO     | models.dialog_model:train_initial:302 - Epoch 20/20 - Train Loss: 5.4784, Val Loss: 6.2600
+2026-04-16 21:20:37.426 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-16 21:20:37.426 | INFO     | __main__:__init__:67 - AI Assistant готов к работе
+2026-04-16 21:20:37.426 | INFO     | monitor.window_monitor:start_session:214 - Начата новая сессия: 2026-04-16 21:20:37.426789
+2026-04-16 21:20:37.428 | INFO     | __main__:start_monitoring:394 - Мониторинг и автообучение запущены
+2026-04-16 21:20:38.208 | INFO     | __main__:run:421 - Запуск AI Assistant...
+2026-04-16 21:21:18.459 | INFO     | __main__:_safe_add_knowledge:141 - Авто-переобучение на новых данных...
+2026-04-16 21:21:18.460 | INFO     | models.dialog_model:train_initial:272 - Обучение на 170 примерах...
+2026-04-16 21:21:21.425 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/3 - Train Loss: 7.2350, Val Loss: 7.2318
+2026-04-16 21:21:24.509 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/3 - Train Loss: 7.2122, Val Loss: 7.2219
+2026-04-16 21:21:27.530 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/3 - Train Loss: 7.1995, Val Loss: 7.2120
+2026-04-16 21:21:27.604 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-16 21:22:19.180 | INFO     | __main__:_safe_add_knowledge:141 - Авто-переобучение на новых данных...
+2026-04-16 21:22:19.181 | INFO     | models.dialog_model:train_initial:272 - Обучение на 180 примерах...
+2026-04-16 21:22:22.304 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/3 - Train Loss: 7.3052, Val Loss: 7.2985
+2026-04-16 21:22:25.292 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/3 - Train Loss: 7.2870, Val Loss: 7.2897
+2026-04-16 21:22:28.305 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/3 - Train Loss: 7.2714, Val Loss: 7.2813
+2026-04-16 21:22:28.358 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-16 21:26:12.651 | INFO     | __main__:_safe_add_knowledge:141 - Авто-переобучение на новых данных...
+2026-04-16 21:26:12.651 | INFO     | models.dialog_model:train_initial:272 - Обучение на 190 примерах...
+2026-04-16 21:26:15.833 | INFO     | models.dialog_model:train_initial:302 - Epoch 1/3 - Train Loss: 7.3752, Val Loss: 7.3719
+2026-04-16 21:26:19.114 | INFO     | models.dialog_model:train_initial:302 - Epoch 2/3 - Train Loss: 7.3579, Val Loss: 7.3633
+2026-04-16 21:26:22.760 | INFO     | models.dialog_model:train_initial:302 - Epoch 3/3 - Train Loss: 7.3412, Val Loss: 7.3547
+2026-04-16 21:26:22.808 | INFO     | models.dialog_model:train_initial:322 - Обучение завершено
+2026-04-16 21:28:34.694 | INFO     | __main__:signal_handler:451 - Получен сигнал завершения
+2026-04-16 21:28:34.695 | INFO     | __main__:stop:398 - Остановка AI Assistant...
+2026-04-16 21:28:34.716 | INFO     | learning.rl_agent:save:135 - RL агент сохранен: C:\Users\Niko\ai_assistant\models\rl_agent.pkl
+2026-04-16 21:28:34.755 | INFO     | monitor.window_monitor:save_session:285 - Сессия сохранена: C:\Users\Niko\ai_assistant\data\session_20260416_212834.pkl
+2026-04-16 21:28:34.759 | INFO     | core.knowledge_manager:save:227 - 💾 База сохранена: 55 записей, 0.02 MB
+2026-04-16 21:28:34.759 | INFO     | __main__:stop:411 - AI Assistant остановлен
